@@ -16,8 +16,8 @@ I am an Information Management intern working towards a role as a **MEAL (Monito
 
 | Week | Topic | Status |
 | --- | --- | --- |
-| 1 | MEAL foundations, results chain, data quality, Excel basics | In progress |
-| 2 | Indicators and logframes | Not started |
+| 1 | MEAL foundations, results chain, data quality, Excel basics | Done |
+| 2 | Indicators and logframes | In progress |
 | 3 | MEAL planning and IPTT | Not started |
 | 4 | Survey design and sampling | Not started |
 | 5 | Digital data collection (KoboToolbox) | Not started |
@@ -30,7 +30,7 @@ I am an Information Management intern working towards a role as a **MEAL (Monito
 ## Skills and tools
 
 - **MEAL:** results chain, monitoring findings and recommendations, data quality checks
-- **Excel:** percentages, COUNT, COUNTIF, COUNTIFS, IF
+- **Excel:** percentages, COUNT, COUNTA, COUNTIF, COUNTIFS, IF, disaggregation by location and sex
 - **Coming next:** logframes, indicators, KoboToolbox, Power BI
 
 ## Portfolio pieces
