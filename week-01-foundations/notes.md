@@ -58,6 +58,34 @@
 
 **What I learnt:** COUNTIF takes only one condition; for two or more use COUNTIFS. Criteria must match the data exactly ("F", not "Female").
 
-## Still to do this week
 
-- [ ] Excel practice: meals by school and sex, percentage achieved, target check
+## 6. Excel practice: school feeding data (completed)
+
+Dataset: 10 children across 2 schools (Lodwar, Kakuma). Target: 80% receive a meal.
+
+| Calculation | Formula | Result |
+| --- | --- | --- |
+| Total received meal | `=COUNTIF(D2:D11,"Yes")` | 7 |
+| Kakuma girls received meal | `=COUNTIFS(B2:B11,"Kakuma",C2:C11,"F",D2:D11,"Yes")` | 2 |
+| Total children | `=COUNTA(A2:A11)` | 10 |
+| % received meal | `=F2/F4` | 70% |
+| Target check | `=IF(F5>=80%,"Target met","Target not met")` | Target not met |
+| Lodwar % | `=COUNTIFS(B2:B11,"Lodwar",D2:D11,"Yes")` / `=COUNTIF(B2:B11,"Lodwar")` | 80% |
+| Kakuma % | `=COUNTIFS(B2:B11,"Kakuma",D2:D11,"Yes")` / `=COUNTIF(B2:B11,"Kakuma")` | 60% |
+
+**What I learnt:**
+- Excel needs double quotes ("Yes"), not single quotes.
+- Include every condition in the question, even if a shorter formula gives the same number by chance.
+- Point to cells (`=F2/F4`) instead of typing numbers, so results update when data changes.
+- COUNTA counts all non-empty cells; start at row 2 to skip the header.
+- **Disaggregation matters:** the overall 70% hid that Lodwar met the target and Kakuma did not.
+- Say "percentage points" when comparing percentages (60% is 20 percentage points below 80%).
+
+**Monitoring finding:** 70% of children (7/10) received a daily meal, below the 80% target. Lodwar met the target (80%, 4/5); Kakuma reached 60% (3/5), 20 percentage points below. In Kakuma, both missed meals were among boys (2 of 3 boys); to be verified given the small sample.
+
+**Recommendations:**
+1. MEAL team verifies Kakuma data against school registers and delivery records within one week.
+2. Programme and logistics teams investigate causes in Kakuma (late deliveries, short supply, boys absent or arriving after meal time) and report back.
+3. Agree corrective actions; MEAL tracks Kakuma meal coverage weekly, disaggregated by sex, until it reaches 80%.
+
+**Week 1 status:** Complete
